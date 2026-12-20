@@ -1,4 +1,4 @@
-# Phan Công Anh · Portfolio
+# Kafuu · Portfolio
 
 Static portfolio for Data Analytics, Data Science, and Applied AI internship applications. Open `index.html` directly to preview it. Serve the repository root on a static host such as Vercel with no build command.
 
