@@ -13,5 +13,6 @@ Static portfolio for Data Analytics, Data Science, and Applied AI internship app
 - CrisisX authorship and pilot results appear in the [IEEE ISMAR 2026 poster program](https://www.ieeeismar.net/2026/posters/#:~:text=P8867).
 - The hotel chart and evaluation use the repository's [lead-time table](https://github.com/KafuuChinooo/HotelRoomAnalyze/blob/main/outputs/tables/cancellation_by_lead_time_band.csv) and [model metrics](https://github.com/KafuuChinooo/HotelRoomAnalyze/blob/main/outputs/models/model_metrics.json).
 - The exam project uses the [analysis summary](https://github.com/KafuuChinooo/highschoolExamAnalysis/blob/main/outputs/analysis_summary.json) and [admission-combination table](https://github.com/KafuuChinooo/highschoolExamAnalysis/blob/main/outputs/tables/combination_stats.csv).
+- The MySpace image is from the iPhone Simulator for build 5. The case study describes the implemented SwiftUI flow and its AniList integration.
 
 Portfolio references include [Jolene Gan](https://www.jolenegan.com/portfolio.html) for project evidence and applied methods, [Joseph Kim](https://thecaptainfalcon.github.io/) for links to analytical artifacts, and [Hriday Chhabria](https://hridayc7.github.io/portfolio/) for presenting research alongside engineering work.
