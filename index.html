@@ -1,141 +1,227 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta
-    name="description"
-    content="Personal portfolio for a tech and innovation student building human-AI experiences."
-  >
-  <title>Portfolio</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Phan Công Anh (Kafuu), a Technology and Innovation student at UEH. Explore my work in data science, applied AI, and adaptive VR research.">
+  <meta name="theme-color" content="#f7f6f1">
+  <meta property="og:title" content="Phan Công Anh · Data Science &amp; Applied AI">
+  <meta property="og:description" content="Selected data projects, AI prototypes, and VR research by Phan Công Anh.">
+  <meta property="og:type" content="website">
+  <title>Phan Công Anh · Data Science &amp; Applied AI</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet"
-  >
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="page-glow page-glow-left" aria-hidden="true"></div>
-  <div class="page-glow page-glow-right" aria-hidden="true"></div>
-
+  <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
-    <div class="container nav-shell">
-      <a class="brand" href="#hero" id="nav-brand">Portfolio</a>
-      <nav class="site-nav" aria-label="Primary">
+    <div class="shell header-inner">
+      <a class="brand" href="#hero"><span class="brand-mark" aria-hidden="true">k.</span> <span>Kafuu<span class="brand-name"> / Phan Công Anh</span></span></a>
+      <nav aria-label="Main navigation">
+        <a href="#projects">Work</a>
+        <a href="#research">Research</a>
         <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
       </nav>
+      <a class="header-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
     </div>
   </header>
 
-  <main>
-    <section class="hero-section container section" id="hero">
+  <main id="main" tabindex="-1">
+    <section class="shell hero" id="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="hero-name" id="hero-name"></p>
-        <p class="eyebrow" id="hero-role"></p>
-        <h1 id="hero-title"></h1>
-        <p class="hero-text" id="hero-intro"></p>
-        <div class="hero-actions">
-          <a class="button button-primary" id="hero-cta" href="#projects">View Projects</a>
-          <a class="button button-secondary" href="#contact">Let's Build Something</a>
+        <p class="label availability"><span aria-hidden="true"></span> Open to internships</p>
+        <h1 id="hero-title">Phan Công Anh<span>.</span></h1>
+        <p class="hero-focus">Data Science &amp; Applied AI</p>
+        <p class="hero-intro">I study Technology and Innovation at UEH. I build data products with Python and SQL and explore how people interact with AI in immersive training.</p>
+        <div class="actions">
+          <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button secondary" href="https://github.com/KafuuChinooo">GitHub <span aria-hidden="true">↗</span></a>
         </div>
       </div>
-      <aside class="hero-panel">
-        <p class="panel-label">Current Focus</p>
-        <ul class="focus-list" id="hero-focus-list"></ul>
-      </aside>
+      <article class="spotlight" aria-labelledby="spotlight-title">
+        <div class="spotlight-top">
+          <p class="label">Featured research</p>
+          <p class="spotlight-venue">IEEE ISMAR 2026</p>
+        </div>
+        <div class="spotlight-media">
+          <img src="assets/projects/crisisx/ward.jpg" width="1024" height="362" alt="CrisisX prototype showing a virtual hospital ward with patients and care staff" fetchpriority="high">
+          <span class="label media-caption">Prototype · VR ward</span>
+        </div>
+        <div class="spotlight-body">
+          <div>
+            <h2 id="spotlight-title">CrisisX</h2>
+            <p>Emotionally adaptive VR for healthcare crisis communication.</p>
+          </div>
+          <a class="circle-link" href="#research" aria-label="Read about CrisisX research">↗</a>
+        </div>
+      </article>
     </section>
 
-    <section class="container section" id="about">
-      <div class="section-heading">
-        <p class="eyebrow">About</p>
-        <h2>Code for efficiency. Create for soul.</h2>
+    <dl class="shell proof" aria-label="Selected results">
+      <div>
+        <dt>Co-author · CrisisX</dt>
+        <dd><a href="#research">IEEE ISMAR ’26 <span aria-hidden="true">↗</span></a></dd>
       </div>
-      <div class="card prose-card">
-        <p id="about-text"></p>
+      <div>
+        <dt>Exam records analyzed</dt>
+        <dd><a href="#exam">1,061,605 <span aria-hidden="true">↗</span></a></dd>
+      </div>
+      <div>
+        <dt>Hotel model · held-out ROC AUC</dt>
+        <dd><a href="#hotel">0.9506 <span aria-hidden="true">↗</span></a></dd>
+      </div>
+    </dl>
+
+    <section class="shell section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading">
+        <div><p class="label">Projects</p><h2 id="projects-title">Selected work<span>.</span></h2></div>
+        <p>Analysis, predictive modeling, and AI prototypes.</p>
+      </div>
+      <div class="work-grid">
+        <article class="work-card" id="hotel">
+          <figure class="cover hotel-cover">
+            <figcaption>Cancellation rate by booking lead time</figcaption>
+            <div class="bar-chart" role="img" aria-label="Cancellation rates: 0 to 7 days, 9.6 percent; 8 to 30 days, 27.9 percent; 31 to 90 days, 37.7 percent; 91 to 180 days, 44.7 percent; 181 or more days, 57.0 percent">
+              <div style="--bar: 16%"><strong>9.6%</strong><span>0–7</span></div>
+              <div style="--bar: 46.5%"><strong>27.9%</strong><span>8–30</span></div>
+              <div style="--bar: 62.8%"><strong>37.7%</strong><span>31–90</span></div>
+              <div style="--bar: 74.5%"><strong>44.7%</strong><span>91–180</span></div>
+              <div style="--bar: 95%"><strong>57%</strong><span>181+</span></div>
+            </div>
+          </figure>
+          <div class="card-body">
+            <p class="label">Machine learning · Dashboard</p>
+            <h3>Hotel booking cancellations</h3>
+            <p>When are guests most likely to cancel? I analyzed 119,390 bookings and built a Streamlit dashboard to explore trends and estimate booking-level risk.</p>
+            <details>
+              <summary>Read case study</summary>
+              <p><b>Method.</b> Cleaned bookings, engineered features, excluded final reservation status, status date, and assigned room type, then trained a histogram-based gradient boosting classifier.</p>
+              <p><b>Result.</b> Cancellations ranged from 9.6% for bookings made within a week of arrival to 57.0% for bookings made 181+ days ahead. The classifier recorded 0.9506 ROC AUC and 0.8253 F1 on a stratified holdout of 23,878 bookings.</p>
+              <p><b>Evaluation scope.</b> The split was random and stratified. Performance on future bookings is untested.</p>
+              <a href="https://github.com/KafuuChinooo/HotelRoomAnalyze/blob/main/outputs/models/model_metrics.json">Model metrics ↗</a>
+            </details>
+            <a class="text-link" href="https://github.com/KafuuChinooo/HotelRoomAnalyze">Source code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="work-card" id="exam">
+          <figure class="cover exam-cover">
+            <figcaption>2024 THPT · Mean admission scores / 30</figcaption>
+            <div class="ranking" role="img" aria-label="Mean scores out of 30: C00, 20.95; A00, 20.90; B00, 20.53; A01, 20.47; D01, 19.51">
+              <div><span>C00</span><i style="--bar: 69.8%"></i><b>20.95</b></div>
+              <div><span>A00</span><i style="--bar: 69.7%"></i><b>20.90</b></div>
+              <div><span>B00</span><i style="--bar: 68.4%"></i><b>20.53</b></div>
+              <div><span>A01</span><i style="--bar: 68.2%"></i><b>20.47</b></div>
+              <div><span>D01</span><i style="--bar: 65.0%"></i><b>19.51</b></div>
+            </div>
+          </figure>
+          <div class="card-body">
+            <p class="label">Exploratory analysis · Education</p>
+            <h3>Vietnam’s high school exam</h3>
+            <p>I analyzed 1,061,605 exam records to compare subject scores, province-level patterns, and university admission subject combinations.</p>
+            <details>
+              <summary>Read case study</summary>
+              <p><b>Method.</b> Validated score ranges and IDs, built province and subject summaries, and explored outliers with IQR and z-scores. I used K-means and PCA to explore score profiles.</p>
+              <p><b>Result.</b> Among the five combinations analyzed, C00 had the highest mean (20.95/30). History and geography had the strongest observed subject correlation (r = 0.66).</p>
+              <p><b>Interpretation.</b> Each combination includes candidates with scores for its required subjects. The comparison is descriptive.</p>
+              <a href="https://github.com/KafuuChinooo/highschoolExamAnalysis/tree/main/notebooks">Analysis notebook ↗</a>
+            </details>
+            <a class="text-link" href="https://github.com/KafuuChinooo/highschoolExamAnalysis">Source code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
+        <article class="work-card" id="virtuhire">
+          <figure class="cover interview-cover">
+            <figcaption>VirtuHire · Interview scene</figcaption>
+            <img src="assets/projects/virtuhire/interview.jpg" width="640" height="296" alt="A virtual interviewer sits across the table in the VirtuHire simulation" loading="lazy">
+          </figure>
+          <div class="card-body">
+            <p class="label">Conversational AI · Unity</p>
+            <h3>VirtuHire</h3>
+            <p>A team prototype for practicing job interviews by voice, with a virtual interviewer that responds in Vietnamese or English.</p>
+            <details>
+              <summary>Read case study</summary>
+              <p><b>Implementation.</b> A Unity client sends recorded speech to a FastAPI backend. Whisper transcribes the recording, Gemini generates the next interview turn, and Piper converts the reply to audio.</p>
+              <p><b>What you can review.</b> The repo includes Unity scenes, the voice backend, and local setup instructions for the simulation.</p>
+              <p class="inline-links"><a href="assets/projects/virtuhire/Poster1_A1%20(1).png">Project poster ↗</a><a href="assets/projects/virtuhire/Poster1_A1%20(2).png">Second poster ↗</a></p>
+            </details>
+            <a class="text-link" href="https://github.com/KafuuChinooo/InterviewSimulator">Source code <span aria-hidden="true">↗</span></a>
+          </div>
+        </article>
       </div>
     </section>
 
-    <section class="container section" id="skills">
-      <div class="section-heading">
-        <p class="eyebrow">Skills</p>
-        <h2>Tools behind the systems.</h2>
+    <section class="shell section" id="research" aria-labelledby="research-title">
+      <div class="research">
+        <div>
+          <p class="label">Research · IEEE ISMAR 2026 poster</p>
+          <h2 id="research-title">CrisisX<span>.</span></h2>
+          <p class="research-lead">Emotionally Adaptive VR Training for Healthcare Crisis Communication</p>
+          <p>I co-authored this research with a team from UEH and its research collaborators. CrisisX lets health professions students practice conversations with a simulated patient whose emotional state changes in response to what they say.</p>
+          <div class="actions">
+            <a class="button primary" href="https://www.ieeeismar.net/2026/posters/#:~:text=P8867">Poster program <span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="https://ueh.edu.vn/cuoc-song-ueh/tin-tuc/crisisx-ung-dung-ai-va-thuc-te-ao-trong-dao-tao-giao-tiep-cham-soc-suc-khoe-78037">UEH research feature <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="research-evidence">
+          <dl class="research-stats">
+            <div><dt>Health professions students in pilot</dt><dd>14</dd></div>
+            <div><dt>UMUX-LITE usability score</dt><dd>76.8<span>/100</span></dd></div>
+          </dl>
+          <p>The system combines an Emotional State Engine with a language model to escalate or de-escalate the conversation. After each session, trainees receive feedback based on a rubric.</p>
+        </div>
       </div>
-      <div class="skills-cloud card" id="skills-cloud"></div>
     </section>
 
-    <section class="container section section-projects" id="projects">
-      <div class="section-heading">
-        <p class="eyebrow">Projects</p>
-        <h2>Systems with a real job to do.</h2>
-      </div>
-      <div class="projects-grid" id="projects-grid"></div>
+    <section class="shell section more-work" aria-labelledby="more-title">
+      <h2 id="more-title">More projects<span>.</span></h2>
+      <ul>
+        <li><a href="https://github.com/KafuuChinooo/MemzyFlashcard"><strong>Memzy</strong><span>Led app development for AI-generated decks, flashcards, and quizzes.</span><span aria-hidden="true">↗</span></a></li>
+        <li><a href="assets/projects/lifeos/Screen1.png"><strong>LifeOS</strong><span>Telegram assistant prototype that captures deadlines and suggests focus blocks.</span><span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/KafuuChinooo/GeneticAlgorithm"><strong>Delivery route optimizer</strong><span>Python and Tkinter simulation of a genetic algorithm for routing.</span><span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/KafuuChinooo/DataWarehouse"><strong>Data warehouse practice</strong><span>Python transformations on sales data while learning warehouse concepts.</span><span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/KafuuChinooo/anilisitscraper"><strong>AniList discovery tool</strong><span>Python tool that queries the AniList GraphQL API to filter and discover anime.</span><span aria-hidden="true">↗</span></a></li>
+        <li><a href="https://github.com/KafuuChinooo/LilithStreamMusic"><strong>Lilith Stream Music</strong><span>Public beta of a community music mod written in C#.</span><span aria-hidden="true">↗</span></a></li>
+      </ul>
     </section>
 
-    <section class="container section" id="contact">
-      <div class="section-heading">
-        <p class="eyebrow">Contact</p>
-        <h2>Let's build something useful.</h2>
+    <section class="shell section about" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="label">About</p>
+        <h2 id="about-title">Hi, I’m Kafuu<span>.</span></h2>
+        <p>I study Technology and Innovation at UEH University in Ho Chi Minh City, Vietnam. My projects span exploratory analysis, machine learning, and voice-based AI. I’m looking for an internship where I can work with real datasets and build tools people can use.</p>
       </div>
-      <div class="card contact-card">
-        <p id="contact-text"></p>
-        <a class="contact-email" id="contact-email" href="#"></a>
-        <div class="contact-links" id="contact-links"></div>
+      <div class="toolkit" id="skills">
+        <h3 class="label">Toolkit</h3>
+        <dl>
+          <div><dt>Data analysis</dt><dd>Python, SQL, Pandas, Jupyter</dd></div>
+          <div><dt>Modeling &amp; visualization</dt><dd>Scikit-learn, Plotly, Seaborn, Streamlit</dd></div>
+          <div><dt>AI applications</dt><dd>FastAPI, Gemini, Whisper, Piper</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-inner">
+        <div>
+          <p class="label">Contact</p>
+          <h2 id="contact-title">Let’s talk<span>.</span></h2>
+          <p>I’m open to Data Analytics, Data Science, and Applied AI internships.</p>
+          <a class="email" href="mailto:contact.anhphancong@gmail.com">contact.anhphancong@gmail.com <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-links" aria-label="Social profiles">
+          <a href="https://github.com/KafuuChinooo">GitHub <span aria-hidden="true">↗</span></a>
+          <a href="https://www.linkedin.com/in/anhphancong/">LinkedIn <span aria-hidden="true">↗</span></a>
+          <a href="https://www.facebook.com/shuvikafuu/">Facebook <span aria-hidden="true">↗</span></a>
+          <a href="https://www.instagram.com/shuvikafuu/">Instagram <span aria-hidden="true">↗</span></a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-shell">
-      <p id="footer-copy"></p>
-      <a href="#hero" class="back-to-top">Back to top</a>
-    </div>
+  <footer class="shell footer">
+    <p>© 2026 Phan Công Anh</p>
+    <a href="#hero">Back to top <span aria-hidden="true">↑</span></a>
   </footer>
-
-  <div class="project-modal" id="project-modal" aria-hidden="true">
-    <div class="project-modal-backdrop" data-close-modal="true"></div>
-    <div
-      class="project-modal-panel"
-      role="dialog"
-      aria-modal="true"
-      aria-labelledby="project-modal-title"
-    >
-      <button class="project-modal-close" id="project-modal-close" type="button" aria-label="Close project details">
-        ×
-      </button>
-      <div class="project-modal-media" id="project-modal-media"></div>
-      <div class="project-modal-content">
-        <p class="project-modal-category" id="project-modal-category"></p>
-        <h3 id="project-modal-title"></h3>
-        <p class="project-modal-description" id="project-modal-description"></p>
-        <div class="project-modal-section">
-          <p class="project-modal-label">Problem</p>
-          <p id="project-modal-problem"></p>
-        </div>
-        <div class="project-modal-section">
-          <p class="project-modal-label">Solution</p>
-          <p id="project-modal-solution"></p>
-        </div>
-        <div class="project-modal-section">
-          <p class="project-modal-label">Impact</p>
-          <p id="project-modal-impact"></p>
-        </div>
-        <div class="project-modal-section">
-          <p class="project-modal-label">Stack</p>
-          <div class="project-stack" id="project-modal-stack"></div>
-        </div>
-        <div class="project-modal-section">
-          <p class="project-modal-label">Links</p>
-          <div class="project-links" id="project-modal-links"></div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script src="script.js"></script>
 </body>
 </html>
