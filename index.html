@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Phan Công Anh (Kafuu), a Technology and Innovation student at UEH. Explore my work in data science, applied AI, and adaptive VR research.">
+  <meta name="description" content="Phan Công Anh, a UEH student seeking a data science internship. Explore my booking risk model, exam data analysis, and IEEE ISMAR research.">
   <meta name="theme-color" content="#f7f6f1">
-  <meta property="og:title" content="Phan Công Anh · Data Science &amp; Applied AI">
+  <meta property="og:title" content="Phan Công Anh · Data Science Portfolio">
   <meta property="og:description" content="Selected data projects, AI prototypes, and VR research by Phan Công Anh.">
   <meta property="og:type" content="website">
-  <title>Phan Công Anh · Data Science &amp; Applied AI</title>
+  <title>Phan Công Anh · Data Science Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@500&amp;family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
@@ -31,53 +31,34 @@
   <main id="main" tabindex="-1">
     <section class="shell hero" id="hero" aria-labelledby="hero-title">
       <div class="hero-copy">
-        <p class="label availability"><span aria-hidden="true"></span> Open to internships</p>
+        <p class="label availability"><span aria-hidden="true"></span> UEH student · Ho Chi Minh City</p>
         <h1 id="hero-title">Phan Công Anh<span>.</span></h1>
-        <p class="hero-focus">Data Science &amp; Applied AI</p>
-        <p class="hero-intro">I study Technology and Innovation at UEH. I build data products with Python and SQL and explore how people interact with AI in immersive training.</p>
+        <p class="hero-focus">Seeking a Data Science Internship</p>
+        <p class="hero-intro">I analyze raw data in Python, evaluate prediction models, and build dashboards so people can explore the results.</p>
         <div class="actions">
-          <a class="button primary" href="#projects">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button primary" href="#hotel">See the booking analysis <span aria-hidden="true">↓</span></a>
           <a class="button secondary" href="https://github.com/KafuuChinooo">GitHub <span aria-hidden="true">↗</span></a>
         </div>
+        <a class="hero-research" href="#research">CrisisX co-author · IEEE ISMAR 2026 poster <span aria-hidden="true">↗</span></a>
       </div>
       <article class="spotlight" aria-labelledby="spotlight-title">
         <div class="spotlight-top">
-          <p class="label">Featured research</p>
-          <p class="spotlight-venue">IEEE ISMAR 2026</p>
+          <p class="label">Featured analysis</p>
+          <p class="spotlight-venue">119,390 bookings</p>
         </div>
-        <div class="spotlight-media">
-          <img src="assets/projects/crisisx/ward.jpg" width="1024" height="362" alt="CrisisX prototype showing a virtual hospital ward with patients and care staff" fetchpriority="high">
-          <span class="label media-caption">Prototype · VR ward</span>
-        </div>
-        <div class="spotlight-body">
-          <div>
-            <h2 id="spotlight-title">CrisisX</h2>
-            <p>Emotionally adaptive VR for healthcare crisis communication.</p>
-          </div>
-          <a class="circle-link" href="#research" aria-label="Read about CrisisX research">↗</a>
-        </div>
+        <h2 id="spotlight-title">Which hotel bookings are most likely to cancel?</h2>
+        <p class="spotlight-lead">In this dataset, cancellations were more common among guests who booked far ahead.</p>
+        <dl class="spotlight-stats" aria-label="Observed cancellation rates by booking lead time">
+          <div><dt>Booked 0–7 days ahead</dt><dd>9.6%</dd></div>
+          <div><dt>Booked 181+ days ahead</dt><dd>57.0%</dd></div>
+        </dl>
+        <a class="spotlight-link" href="https://github.com/KafuuChinooo/HotelRoomAnalyze/blob/main/outputs/reports/analysis_report.md">Open the analysis report <span aria-hidden="true">↗</span></a>
       </article>
     </section>
-
-    <dl class="shell proof" aria-label="Selected results">
-      <div>
-        <dt>Co-author · CrisisX</dt>
-        <dd><a href="#research">IEEE ISMAR ’26 <span aria-hidden="true">↗</span></a></dd>
-      </div>
-      <div>
-        <dt>Exam records analyzed</dt>
-        <dd><a href="#exam">1,061,605 <span aria-hidden="true">↗</span></a></dd>
-      </div>
-      <div>
-        <dt>Hotel model · held-out ROC AUC</dt>
-        <dd><a href="#hotel">0.9506 <span aria-hidden="true">↗</span></a></dd>
-      </div>
-    </dl>
 
     <section class="shell section" id="projects" aria-labelledby="projects-title">
       <div class="section-heading">
         <div><p class="label">Projects</p><h2 id="projects-title">Selected work<span>.</span></h2></div>
-        <p>Analysis, predictive modeling, and AI prototypes.</p>
       </div>
       <div class="work-grid">
         <article class="work-card" id="hotel">
@@ -92,17 +73,20 @@
             </div>
           </figure>
           <div class="card-body">
-            <p class="label">Machine learning · Dashboard</p>
+            <p class="label">Predictive modeling · Streamlit</p>
             <h3>Hotel booking cancellations</h3>
-            <p>When are guests most likely to cancel? I analyzed 119,390 bookings and built a Streamlit dashboard to explore trends and estimate booking-level risk.</p>
+            <p>I cleaned 119,390 bookings, trained a cancellation model, and built a Streamlit dashboard to explore trends and estimate booking-level risk.</p>
             <details>
               <summary>Read case study</summary>
               <p><b>Method.</b> Cleaned bookings, engineered features, excluded final reservation status, status date, and assigned room type, then trained a histogram-based gradient boosting classifier.</p>
               <p><b>Result.</b> Cancellations ranged from 9.6% for bookings made within a week of arrival to 57.0% for bookings made 181+ days ahead. The classifier recorded 0.9506 ROC AUC and 0.8253 F1 on a stratified holdout of 23,878 bookings.</p>
-              <p><b>Evaluation scope.</b> The split was random and stratified. Performance on future bookings is untested.</p>
+              <p><b>Next evaluation.</b> Test on a later booking period using only features available when the prediction would be made.</p>
               <a href="https://github.com/KafuuChinooo/HotelRoomAnalyze/blob/main/outputs/models/model_metrics.json">Model metrics ↗</a>
             </details>
-            <a class="text-link" href="https://github.com/KafuuChinooo/HotelRoomAnalyze">Source code <span aria-hidden="true">↗</span></a>
+            <div class="inline-links">
+              <a class="text-link" href="https://github.com/KafuuChinooo/HotelRoomAnalyze/blob/main/outputs/reports/analysis_report.md">Analysis report <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://github.com/KafuuChinooo/HotelRoomAnalyze">Source code <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
         <article class="work-card" id="exam">
@@ -119,15 +103,17 @@
           <div class="card-body">
             <p class="label">Exploratory analysis · Education</p>
             <h3>Vietnam’s high school exam</h3>
-            <p>I analyzed 1,061,605 exam records to compare subject scores, province-level patterns, and university admission subject combinations.</p>
+            <p>I validated 1,061,605 exam records and compared scores by subject, province, and the subject combinations used for university admission.</p>
             <details>
               <summary>Read case study</summary>
               <p><b>Method.</b> Validated score ranges and IDs, built province and subject summaries, and explored outliers with IQR and z-scores. I used K-means and PCA to explore score profiles.</p>
               <p><b>Result.</b> Among the five combinations analyzed, C00 had the highest mean (20.95/30). History and geography had the strongest observed subject correlation (r = 0.66).</p>
               <p><b>Interpretation.</b> Each combination includes candidates with scores for its required subjects. The comparison is descriptive.</p>
-              <a href="https://github.com/KafuuChinooo/highschoolExamAnalysis/tree/main/notebooks">Analysis notebook ↗</a>
             </details>
-            <a class="text-link" href="https://github.com/KafuuChinooo/highschoolExamAnalysis">Source code <span aria-hidden="true">↗</span></a>
+            <div class="inline-links">
+              <a class="text-link" href="https://github.com/KafuuChinooo/highschoolExamAnalysis/tree/main/notebooks">Analysis notebook <span aria-hidden="true">↗</span></a>
+              <a class="text-link" href="https://github.com/KafuuChinooo/highschoolExamAnalysis">Source code <span aria-hidden="true">↗</span></a>
+            </div>
           </div>
         </article>
         <article class="work-card" id="virtuhire">
@@ -136,7 +122,7 @@
             <img src="assets/projects/virtuhire/interview.jpg" width="640" height="296" alt="A virtual interviewer sits across the table in the VirtuHire simulation" loading="lazy">
           </figure>
           <div class="card-body">
-            <p class="label">Conversational AI · Unity</p>
+            <p class="label">Conversational AI · Team prototype</p>
             <h3>VirtuHire</h3>
             <p>A team prototype for practicing job interviews by voice, with a virtual interviewer that responds in Vietnamese or English.</p>
             <details>
@@ -157,13 +143,14 @@
           <p class="label">Research · IEEE ISMAR 2026 poster</p>
           <h2 id="research-title">CrisisX<span>.</span></h2>
           <p class="research-lead">Emotionally Adaptive VR Training for Healthcare Crisis Communication</p>
-          <p>I co-authored this research with a team from UEH and its research collaborators. CrisisX lets health professions students practice conversations with a simulated patient whose emotional state changes in response to what they say.</p>
+          <p>I co-authored the IEEE ISMAR 2026 poster for CrisisX. Our team built a VR prototype for health professions students to practice crisis conversations with a virtual patient that responds to what they say.</p>
           <div class="actions">
             <a class="button primary" href="https://www.ieeeismar.net/2026/posters/#:~:text=P8867">Poster program <span aria-hidden="true">↗</span></a>
             <a class="button secondary" href="https://ueh.edu.vn/cuoc-song-ueh/tin-tuc/crisisx-ung-dung-ai-va-thuc-te-ao-trong-dao-tao-giao-tiep-cham-soc-suc-khoe-78037">UEH research feature <span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <div class="research-evidence">
+          <img src="assets/projects/crisisx/ward.jpg" width="1024" height="362" alt="CrisisX prototype showing a virtual hospital ward with patients and care staff" loading="lazy">
           <dl class="research-stats">
             <div><dt>Health professions students in pilot</dt><dd>14</dd></div>
             <div><dt>UMUX-LITE usability score</dt><dd>76.8<span>/100</span></dd></div>
@@ -189,12 +176,12 @@
       <div>
         <p class="label">About</p>
         <h2 id="about-title">Hi, I’m Kafuu<span>.</span></h2>
-        <p>I study Technology and Innovation at UEH University in Ho Chi Minh City, Vietnam. My projects span exploratory analysis, machine learning, and voice-based AI. I’m looking for an internship where I can work with real datasets and build tools people can use.</p>
+        <p>I study Technology and Innovation at UEH University in Ho Chi Minh City, Vietnam. I’m looking for a data science internship where I can contribute to data preparation, exploratory analysis, model evaluation, and reporting.</p>
       </div>
       <div class="toolkit" id="skills">
         <h3 class="label">Toolkit</h3>
         <dl>
-          <div><dt>Data analysis</dt><dd>Python, SQL, Pandas, Jupyter</dd></div>
+          <div><dt>Data analysis</dt><dd>Python, Pandas, Jupyter, SQL fundamentals</dd></div>
           <div><dt>Modeling &amp; visualization</dt><dd>Scikit-learn, Plotly, Seaborn, Streamlit</dd></div>
           <div><dt>AI applications</dt><dd>FastAPI, Gemini, Whisper, Piper</dd></div>
         </dl>
@@ -206,7 +193,7 @@
         <div>
           <p class="label">Contact</p>
           <h2 id="contact-title">Let’s talk<span>.</span></h2>
-          <p>I’m open to Data Analytics, Data Science, and Applied AI internships.</p>
+          <p>I’m available for data science and analytics internships.</p>
           <a class="email" href="mailto:contact.anhphancong@gmail.com">contact.anhphancong@gmail.com <span aria-hidden="true">↗</span></a>
         </div>
         <div class="contact-links" aria-label="Social profiles">

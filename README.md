@@ -6,7 +6,7 @@ Static portfolio for Data Analytics, Data Science, and Applied AI internship app
 
 - Content, case studies, contact links, and chart labels are in `index.html`.
 - Layout, colors, and typography are in `style.css`.
-- Project images and posters are under `assets/projects/`. The LifeOS screenshot and VirtuHire posters came from the original portfolio. The CrisisX hero image is cropped from the team's prototype still in the [UEH research feature](https://ueh.edu.vn/cuoc-song-ueh/tin-tuc/crisisx-ung-dung-ai-va-thuc-te-ao-trong-dao-tao-giao-tiep-cham-soc-suc-khoe-78037).
+- Project images and posters are under `assets/projects/`. The LifeOS screenshot and VirtuHire posters came from the original portfolio. The CrisisX research image is cropped from the team's prototype still in the [UEH research feature](https://ueh.edu.vn/cuoc-song-ueh/tin-tuc/crisisx-ung-dung-ai-va-thuc-te-ao-trong-dao-tao-giao-tiep-cham-soc-suc-khoe-78037).
 
 ## Sources
 
